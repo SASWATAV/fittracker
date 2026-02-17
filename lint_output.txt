@@ -1,0 +1,42 @@
+
+> app@0.1.0 lint
+> eslint
+
+
+C:\Users\saswa\OneDrive\Documents\Desktop\ProperWorkoutPlanner\src\app\calendar\page.tsx
+  40:19  warning  'allCompleted' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\saswa\OneDrive\Documents\Desktop\ProperWorkoutPlanner\src\app\dashboard\page.tsx
+   72:65  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  109:66  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  109:88  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+
+C:\Users\saswa\OneDrive\Documents\Desktop\ProperWorkoutPlanner\src\app\diet\page.tsx
+  93:88  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\saswa\OneDrive\Documents\Desktop\ProperWorkoutPlanner\src\app\history\page.tsx
+  51:78  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  65:74  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\saswa\OneDrive\Documents\Desktop\ProperWorkoutPlanner\src\app\workouts\page.tsx
+  97:88  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\saswa\OneDrive\Documents\Desktop\ProperWorkoutPlanner\src\components\features\DietCard.tsx
+  6:51  warning  'Utensils' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\saswa\OneDrive\Documents\Desktop\ProperWorkoutPlanner\src\components\features\WorkoutCard.tsx
+  6:51  warning  'Activity' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\saswa\OneDrive\Documents\Desktop\ProperWorkoutPlanner\src\components\ui\Input.tsx
+  4:18  error  An interface declaring no members is equivalent to its supertype  @typescript-eslint/no-empty-object-type
+
+C:\Users\saswa\OneDrive\Documents\Desktop\ProperWorkoutPlanner\src\hooks\useFitness.tsx
+   3:55  warning  'useState' is defined but never used                                                                               @typescript-eslint/no-unused-vars
+  65:8   warning  React Hook useEffect has a missing dependency: 'refreshStreaks'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+  67:39  warning  'workoutDate' is defined but never used                                                                            @typescript-eslint/no-unused-vars
+
+C:\Users\saswa\OneDrive\Documents\Desktop\ProperWorkoutPlanner\src\hooks\useLocalStorage.ts
+  3:20  warning  'useEffect' is defined but never used  @typescript-eslint/no-unused-vars
+
+??? 15 problems (8 errors, 7 warnings)
+
